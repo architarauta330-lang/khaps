@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KHAPHS - Luxury Spa &amp; Beauty Salon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500;6..96,600&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-shell" id="navbarShell">
+      <div class="container navbar-inner">
+        <a class="brand" href="index.html" aria-label="KHAPHS Home">
+          <img src="logo.jpeg" alt="KHAPHS Logo" width="44" height="44" decoding="async">
+          <span>KHAPHS</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#home" class="js-navlink">Home</a>
+          <a href="#about" class="js-navlink">About</a>
+          <a href="#services" class="js-navlink">Services</a>
+          <a href="#gallery" class="js-navlink">Gallery</a>
+          <a href="#contact" class="js-navlink">Contact</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn--primary" href="#booking">Book Appointment</a>
+          <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer" data-drawer-open>
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="drawer-overlay" data-drawer-close></div>
+    <aside class="drawer" id="mobileDrawer" aria-label="Mobile menu" aria-hidden="true">
+      <div class="drawer-head">
+        <a class="brand" href="index.html">
+          <img src="logo.jpeg" alt="KHAPHS Logo" width="44" height="44" decoding="async">
+          <span>KHAPHS</span>
+        </a>
+        <button class="drawer-close" type="button" aria-label="Close menu" data-drawer-close>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile primary">
+        <a href="#home" class="js-navlink" data-drawer-close>Home <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#about" class="js-navlink" data-drawer-close>About <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#services" class="js-navlink" data-drawer-close>Services <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#gallery" class="js-navlink" data-drawer-close>Gallery <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="js-navlink" data-drawer-close>Contact <i class="fa-solid fa-arrow-right"></i></a>
+      </nav>
+      <div class="drawer-cta">
+        <a class="btn btn--primary" href="#booking" data-drawer-close>Book Appointment</a>
+        <a class="btn btn--ghost" href="#services" data-drawer-close>Explore Services</a>
+      </div>
+    </aside>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg" role="img" aria-label="Luxury spa ambience background"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-grid">
+          <div>
+            <div class="badge reveal" data-reveal="fade-in"><i class="fa-solid fa-spa"></i> Premium Spa &amp; Beauty</div>
+            <h1 class="hero-title">Luxury <span class="highlight">wellness</span>, crafted with <span class="highlight">precision</span>.</h1>
+            <p class="hero-subtitle">A calm, high-end sanctuary for hair, skin, massage therapy, and bridal beauty. Designed for comfort. Delivered with care.</p>
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#booking">Book Appointment</a>
+              <a class="btn btn--ghost" href="#services">Explore Services</a>
+            </div>
+          </div>
+          <div class="hero-side">
+            <div class="hero-panel reveal" data-reveal="slide-in">
+              <div class="badge"><i class="fa-solid fa-shield-heart"></i> Hygiene first. Luxury always.</div>
+              <h3>Signature experience, every visit.</h3>
+              <p>Clinical-grade sanitation, premium products, and expert therapists — curated to elevate your confidence and restore your calm.</p>
+              <div class="mini">
+                <div class="mini-card">
+                  <strong>Gold-standard care</strong>
+                  <span>Certified specialists &amp; premium rituals</span>
+                </div>
+                <div class="mini-card">
+                  <strong>Easy booking</strong>
+                  <span>Choose date &amp; time in seconds</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="about">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <div class="kicker">Our Philosophy</div>
+          <h2 class="section-title">A sanctuary of quiet luxury.</h2>
+          <p class="section-subtitle">We blend modern wellness care with timeless rituals — calm interiors, elevated service, and detail-perfect results.</p>
+        </div>
+        <div class="grid about-grid">
+          <div class="about-media reveal" data-reveal="fade-in">
+            <img src="img/spa-hero.png" alt="KHAPHS interior and treatments" loading="lazy" decoding="async">
+          </div>
+          <div class="about-body reveal" data-reveal="fade-up">
+            <h2>The art of balance: body, skin, and spirit.</h2>
+            <p>From restorative massage to luminous facials and precision hair services, every appointment is tailored to you — refined, serene, and unmistakably premium.</p>
+            <div class="bullets">
+              <div class="bullet">
+                <i class="fa-solid fa-award"></i>
+                <div>
+                  <strong>Certified therapists</strong>
+                  <span>Expert hands trained in global wellness rituals.</span>
+                </div>
+              </div>
+              <div class="bullet">
+                <i class="fa-solid fa-seedling"></i>
+                <div>
+                  <strong>Premium products</strong>
+                  <span>Curated botanicals and luxury-grade formulas.</span>
+                </div>
+              </div>
+              <div class="bullet">
+                <i class="fa-solid fa-shield"></i>
+                <div>
+                  <strong>Hygiene assured</strong>
+                  <span>Sanitized beyond standards for your peace of mind.</span>
+                </div>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#booking">Book Appointment</a>
+              <a class="btn btn--ghost" href="about.html">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <div class="kicker">Services</div>
+          <h2 class="section-title">Signature treatments, tailored for you.</h2>
+          <p class="section-subtitle">A modern luxury menu — hair, facial, massage, bridal beauty, and finishing touches designed to elevate your confidence.</p>
+        </div>
+        <div class="grid services-grid">
+          <article class="service-card reveal" data-reveal="fade-up">
+            <div class="service-media">
+              <img src="img/spa-hair.jpg" alt="Hair styling service" loading="lazy" decoding="async">
+            </div>
+            <div class="service-body">
+              <h3>Hair Treatment</h3>
+              <p>Precision cuts, styling, and premium hair care for a polished finish.</p>
+              <div class="service-meta">
+                <span class="chip"><i class="fa-solid fa-scissors"></i> Styling</span>
+                <span class="chip"><i class="fa-solid fa-droplet"></i> Care</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <div class="service-media">
+              <img src="img/spa-facial.jpg" alt="Facial and skincare service" loading="lazy" decoding="async">
+            </div>
+            <div class="service-body">
+              <h3>Facial Treatment</h3>
+              <p>Glow facials and advanced skin rituals for clarity and radiance.</p>
+              <div class="service-meta">
+                <span class="chip"><i class="fa-solid fa-spa"></i> Skin</span>
+                <span class="chip"><i class="fa-solid fa-wand-magic-sparkles"></i> Glow</span>
+              </div>
+            </div>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <div class="service-media">
+              <img src="img/spa-massage.jpg" alt="Body massage service" loading="lazy" decoding="async">
+            </div>
+            <div class="service-body">
+              <h3>Body Massage</h3>
+              <p>Therapeutic massage to melt tension and restore calm.</p>
+              <div class="service-meta">
+                <span class="chip"><i class="fa-solid fa-hands"></i> Therapy</span>
+                <span class="chip"><i class="fa-solid fa-moon"></i> Relax</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="reveal u-mt-22" data-reveal="fade-in">
+          <a class="btn btn--ghost" href="services.html">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="gallery">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <div class="kicker">Gallery</div>
+          <h2 class="section-title">Crafted spaces. Beautiful results.</h2>
+          <p class="section-subtitle">A glimpse into our ambience, treatments, and finishing touches. Tap any image to view.</p>
+        </div>
+        <div class="gallery-masonry">
+          <button class="gallery-item reveal" data-reveal="fade-up" type="button" data-src="img/spa-hero.png" aria-label="Open gallery image 1">
+            <img src="img/spa-hero.png" alt="Spa ambience" loading="lazy" decoding="async">
+            <div class="gallery-cap">Calm ambience</div>
+          </button>
+          <button class="gallery-item reveal" data-reveal="fade-up" type="button" data-src="img/spa-facial.jpg" aria-label="Open gallery image 2">
+            <img src="img/spa-facial.jpg" alt="Treatment room" loading="lazy" decoding="async">
+            <div class="gallery-cap">Luxury treatments</div>
+          </button>
+          <button class="gallery-item reveal" data-reveal="fade-up" type="button" data-src="img/G3.jpg" aria-label="Open gallery image 3">
+            <img src="img/G3.jpg" alt="Beauty service" loading="lazy" decoding="async">
+            <div class="gallery-cap">Precision beauty</div>
+          </button>
+          <button class="gallery-item reveal" data-reveal="fade-up" type="button" data-src="img/G4.jpg" aria-label="Open gallery image 4">
+            <img src="img/G4.jpg" alt="Spa details" loading="lazy" decoding="async">
+            <div class="gallery-cap">Premium details</div>
+          </button>
+          <button class="gallery-item reveal" data-reveal="fade-up" type="button" data-src="img/G5.jpg" aria-label="Open gallery image 5">
+            <img src="img/G5.jpg" alt="Client experience" loading="lazy" decoding="async">
+            <div class="gallery-cap">Client experience</div>
+          </button>
+          <button class="gallery-item reveal" data-reveal="fade-up" type="button" data-src="img/spa-hair.jpg" aria-label="Open gallery image 6">
+            <img src="img/spa-hair.jpg" alt="Finishing touches" loading="lazy" decoding="async">
+            <div class="gallery-cap">Finishing touches</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <div class="kicker">Testimonials</div>
+          <h2 class="section-title">Quiet confidence. Real results.</h2>
+          <p class="section-subtitle">A premium experience built on details — cleanliness, comfort, and consistent quality.</p>
+        </div>
+        <div class="testimonials-shell">
+          <div class="card testimonial-stage reveal" data-reveal="fade-in">
+            <div class="testimonial-item active">
+              <div class="quote">“</div>
+              <p class="testimonial-text">I’ve been coming here for regular treatments and it’s always a premium experience. The team is professional, the space is spotless, and the results are consistently amazing.</p>
+              <div class="testimonial-foot">
+                <div class="stars" aria-label="5 stars">★★★★★</div>
+                <div class="name">Jennifer T.</div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="quote">“</div>
+              <p class="testimonial-text">The staff made me feel comfortable and welcomed. Every step felt intentional and high-end. Highly recommend to anyone looking for true luxury care.</p>
+              <div class="testimonial-foot">
+                <div class="stars" aria-label="5 stars">★★★★★</div>
+                <div class="name">Raksha C.</div>
+              </div>
+            </div>
+            <div class="testimonial-item">
+              <div class="quote">“</div>
+              <p class="testimonial-text">Calm environment, fantastic service, and a team that understands what you need. You leave feeling refreshed, confident, and cared for.</p>
+              <div class="testimonial-foot">
+                <div class="stars" aria-label="5 stars">★★★★★</div>
+                <div class="name">Grace S.</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-aside">
+            <div class="card aside-card reveal" data-reveal="fade-up">
+              <strong>Premium ritual</strong>
+              <span>Every appointment includes consultation, tailored care, and a calm finish.</span>
+            </div>
+            <div class="card aside-card reveal" data-reveal="fade-up">
+              <strong>Gold-level hygiene</strong>
+              <span>Clinical-grade sterilization across tools, rooms, and high-touch surfaces.</span>
+            </div>
+            <div class="card aside-card reveal" data-reveal="fade-up">
+              <strong>Luxury products</strong>
+              <span>Curated formulas designed to perform — clean, effective, and premium.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="booking">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <div class="kicker">Booking</div>
+          <h2 class="section-title">Reserve your moment of calm.</h2>
+          <p class="section-subtitle">Choose a service and preferred time. We’ll confirm your appointment via phone.</p>
+        </div>
+        <div class="booking-wrap">
+          <div class="card booking-card reveal" data-reveal="fade-in">
+            <p class="booking-note">Your booking is secured instantly in our system. For the best experience, please arrive 10 minutes early.</p>
+            <form id="bookingForm" class="form" novalidate>
+              <div class="field">
+                <label class="label" for="name">Full Name</label>
+                <input class="input" type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label class="label" for="phone">Phone Number</label>
+                <input class="input" type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+              </div>
+              <div class="field">
+                <label class="label" for="service">Select Service</label>
+                <select class="select" id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option value="Hair Treatment">Hair Treatment</option>
+                  <option value="Facial Treatment">Facial Treatment</option>
+                  <option value="Body Massage">Body Massage</option>
+                  <option value="Bridal Makeup">Bridal Makeup</option>
+                  <option value="Manicure &amp; Pedicure">Manicure &amp; Pedicure</option>
+                </select>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label class="label" for="date">Preferred Date</label>
+                  <input class="input" type="date" id="date" name="date" required>
+                </div>
+                <div class="field">
+                  <label class="label" for="time">Preferred Time</label>
+                  <select class="select" id="time" name="time" required>
+                    <option value="">--:--</option>
+                    <option value="09:00">09:00 AM</option>
+                    <option value="10:00">10:00 AM</option>
+                    <option value="11:00">11:00 AM</option>
+                    <option value="12:00">12:00 PM</option>
+                    <option value="14:00">02:00 PM</option>
+                    <option value="15:00">03:00 PM</option>
+                    <option value="16:00">04:00 PM</option>
+                    <option value="17:00">05:00 PM</option>
+                    <option value="18:00">06:00 PM</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn btn--primary submit" id="bookingSubmit">Book Appointment</button>
+            </form>
+            <div id="bookingMessage" class="alert" role="status" aria-live="polite"></div>
+          </div>
+          <div class="card booking-card reveal" data-reveal="fade-up">
+            <div class="badge"><i class="fa-solid fa-clock"></i> Hours</div>
+            <h3 class="u-m0 u-mt-12 u-display u-title-22">Open daily</h3>
+            <p class="u-m0 u-mt-10 u-text-muted">Mon–Sat: 9:00 AM – 7:00 PM<br>Sun: 10:00 AM – 5:00 PM</p>
+            <div class="divider u-my-20"></div>
+            <div class="badge"><i class="fa-solid fa-phone"></i> Confirmation</div>
+            <p class="u-m0 u-mt-10 u-text-muted">Our concierge team will call to confirm and finalize your session.</p>
+            <div class="u-mt-18 u-flex u-gap-12 u-flex-wrap">
+              <a class="btn btn--ghost" href="#contact">Contact Us</a>
+              <a class="btn btn--dark" href="services.html">Explore Full Menu</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal" data-reveal="fade-up">
+          <div class="kicker">Contact</div>
+          <h2 class="section-title">Reach out. We’ll take care of the rest.</h2>
+          <p class="section-subtitle">Questions about services or appointments? Send a message and we’ll respond as soon as possible.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="card contact-card reveal" data-reveal="fade-in">
+            <div class="contact-list">
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong>Our Sanctuary</strong>
+                  <span>123 Serenity Plaza, Luxury Row,<br>Metropolis, NY 10012</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <strong>Inquiries</strong>
+                  <span>+1 (212) 555-8800</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <strong>Email</strong>
+                  <span>concierge@khaphs-spa.com</span>
+                </div>
+              </div>
+            </div>
+            <div class="map u-mt-18">
+              <iframe title="KHAPHS location" loading="lazy" src="https://www.google.com/maps?q=123%20Serenity%20Plaza%2C%20New%20York%2C%20NY%2010012&output=embed"></iframe>
+            </div>
+          </div>
+          <div class="card contact-card reveal" data-reveal="fade-up">
+            <form class="form" action="#" method="post">
+              <div class="field">
+                <label class="label" for="contactName">Name</label>
+                <input class="input" id="contactName" name="contactName" type="text" placeholder="Your name">
+              </div>
+              <div class="field">
+                <label class="label" for="contactEmail">Email</label>
+                <input class="input" id="contactEmail" name="contactEmail" type="email" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label class="label" for="contactMessage">Message</label>
+                <textarea class="textarea" id="contactMessage" name="contactMessage" placeholder="How can we help?"></textarea>
+              </div>
+              <button class="btn btn--primary submit" type="submit">Send Message</button>
+            </form>
+            <p class="u-m0 u-mt-14 u-small">For bookings, use the appointment form above to reserve your preferred slot.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img src="logo.jpeg" alt="KHAPHS Logo" width="44" height="44" decoding="async">
+            <span>KHAPHS</span>
+          </a>
+          <p>Luxury Spa &amp; Beauty Salon — premium care for hair, skin, massage therapy, and bridal beauty.</p>
+          <div class="social" aria-label="Social links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links" aria-label="Footer links">
+          <div class="kicker">Navigate</div>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#booking">Booking</a>
+        </div>
+        <div class="footer-links" aria-label="Footer contact">
+          <div class="kicker">Contact</div>
+          <a href="#contact">Contact details</a>
+          <a href="services.html">Service menu</a>
+          <a href="about.html">Brand story</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 KHAPHS. All rights reserved.</div>
+        <div>Designed for a premium luxury experience.</div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img id="lightbox-img" src="" alt="Gallery preview">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
